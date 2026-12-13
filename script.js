@@ -28,7 +28,7 @@ function showScores() {
 
   if (arr.length === 0) {
     // 2. Use innerHTML (not textContent) so the browser renders the HTML tags
-    scores.innerHTML = `<table><tr><td>No scores yet</td></tr></table>`;
+    scores.innerHTML = "No scores yet";
   } else {
     const tb = document.createElement("table");
     const tr = document.createElement("tr");
